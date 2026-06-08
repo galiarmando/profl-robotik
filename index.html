@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelompok 4 - Robot Lengan 4 DOF</title>
+    <style>
+        :root {
+            --primary-color: #1e3a8a;
+            --secondary-color: #0284c7;
+            --accent-color: #f59e0b;
+            --text-dark: #1f2937;
+            --bg-light: #f3f4f6;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-content: center;
+        }
+
+        .container {
+            max-width: 600px;
+            width: 100%;
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            border-top: 8px solid var(--primary-color);
+        }
+
+        .header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: #ffffff;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 1.6rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1rem;
+            color: #e0f2fe;
+            font-weight: 500;
+        }
+
+        .content {
+            padding: 25px 20px;
+        }
+
+        .project-title {
+            text-align: center;
+            background: #f0fdf4;
+            border: 1px solid #bbf7d0;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+        }
+
+        .project-title h2 {
+            font-size: 1.1rem;
+            color: #166534;
+        }
+
+        .section-title {
+            font-size: 1.1rem;
+            color: var(--primary-color);
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .member-list {
+            list-style: none;
+            margin-bottom: 25px;
+        }
+
+        .member-item {
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+            padding: 12px 15px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .member-name {
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .member-nim {
+            background: #e0f2fe;
+            color: #0369a1;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: bold;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background: #f9fafb;
+            border-top: 1px solid #e5e7eb;
+            font-size: 0.85rem;
+            color: #6b7280;
+        }
+
+        .footer strong {
+            color: var(--text-dark);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>Kelompok 4</h1>
+        <p>Proyek Akhir Mata Kuliah Perancangan Kendali (Robotik)</p>
+    </div>
+
+    <div class="content">
+        <div class="project-title">
+            <h2>PERANCANGAN ROBOT LENGAN 4 DOF UNTUK PICK AND PLACE</h2>
+        </div>
+
+      <div class="section-title" style="text-align: center;">Nama dan NIM Anggota</div>
+        <ul class="member-list">
+            <li class="member-item">
+                <span class="member-name">Gali Armando</span>
+                <span class="member-nim">5233151035</span>
+            </li>
+            <li class="member-item">
+                <span class="member-name">Christina Elseria Rahelta</span>
+                <span class="member-nim">5233151026</span>
+            </li>
+            <li class="member-item">
+                <span class="member-name">Marissa Dealova Marbun</span>
+                <span class="member-nim">5231151027</span>
+            </li>
+        </ul>
+
+        <p style="font-size: 0.9rem; color: #4b5563; text-align: center; line-height: 1.5;">
+            Program Studi Pendidikan Teknologi Informatika dan Komputer<br>
+            Jurusan Pendidikan Teknik Elektro<br>
+            Fakultas Teknik<br>
+            Universitas Negeri Medan<br>
+            2026
+        </p>
+    </div>
+
+    <div class="footer">
+        &copy; 2026 Kelompok 4 PTIK-C. All Rights Reserved.
+    </div>
+</div>
+
+</body>
+</html>
